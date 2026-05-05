@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Compromised // DarkSage</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- SCARY OVERLAY -->
+    <div id="overlay">
+        <div class="glitch" id="glitchText">⚡ DarkSage ⚡</div>
+        <div class="warning-flash">⚠ SYSTEM COMPROMISED ⚠</div>
+
+        <div class="terminal" id="terminal">
+            <div class="line">[DarkSage] Establishing encrypted tunnel...</div>
+            <div class="line">[DarkSage] Firewall bypassed — IP masked</div>
+            <div class="line">[DarkSage] Injecting rootkit into kernel... SUCCESS</div>
+            <div class="line">[DarkSage] Accessing file system... 100%</div>
+            <div class="line">[DarkSage] Harvesting credentials... DONE</div>
+            <div class="line"><span style="color:#ff0000;">[DarkSage] Full system control acquired</span></div>
+            <div class="line"><span style="color:#ff0000;">[DarkSage] You have been hacked by DarkSage</span></div>
+        </div>
+
+        <div id="countdownText">
+            ⏳ DarkSage is encrypting your files in <span id="timer">15</span> seconds...
+        </div>
+    </div>
+
+    <!-- RED SCREEN FLASH -->
+    <div class="red-flash" id="redFlash"></div>
+
+    <!-- REVEAL SCREEN -->
+    <div class="reveal" id="revealScreen">
+        <div class="joke-title">😂 JUST KIDDING! 😂</div>
+        <div class="reveal-subtitle">
+            <span class="darksage-highlight">DarkSage</span> got you good!
+        </div>
+        <div class="sub-text">
+            Nothing was hacked. No data was stolen.<br>
+            Your device is 100% safe. This was just a prank!
+        </div>
+        <button class="reset-btn" onclick="location.reload()">Click to Reset (or close tab)</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
